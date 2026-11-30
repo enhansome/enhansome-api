@@ -69,7 +69,7 @@
 
 ### Curated list
 
-* [Awesome APIs Directory](https://github.com/Abhishaker17/Awesome-APIs) ⭐ 24,164 | 🐛 215 | 📅 2026-05-03 – A public list of APIs from round the web.
+* [Awesome APIs Directory](https://github.com/Abhishaker17/Awesome-APIs) ⭐ 24,166 | 🐛 218 | 📅 2026-05-03 – A public list of APIs from round the web.
 * [public apis](https://github.com/toddmotto/public-apis) ⭐ 2,742 | 🐛 13 | 📅 2024-06-23 – A collective list of public JSON APIs for use in web development.
 
 ### Directory
@@ -78,9 +78,9 @@
 
 ### Querying
 
-* [Bruno](https://github.com/usebruno/bruno) ⭐ 48,628 | 🐛 2,014 | 🌐 JavaScript | 📅 2026-11-27 - Opensource IDE for exploring and testing APIs.
-* [httpie](https://github.com/jkbrzt/httpie) ⭐ 38,766 | 🐛 371 | 🌐 Python | 📅 2024-12-17 – Command line HTTP client, far more dev-friendly than `curl`.
-* [jq](https://github.com/stedolan/jq) ⭐ 36,388 | 🐛 473 | 🌐 C | 📅 2026-11-02 – Command line JSON processor, to use in combination with a command-line HTTP client like cURL.
+* [Bruno](https://github.com/usebruno/bruno) ⭐ 48,642 | 🐛 2,020 | 🌐 JavaScript | 📅 2026-11-27 - Opensource IDE for exploring and testing APIs.
+* [httpie](https://github.com/jkbrzt/httpie) ⭐ 38,773 | 🐛 372 | 🌐 Python | 📅 2024-12-17 – Command line HTTP client, far more dev-friendly than `curl`.
+* [jq](https://github.com/stedolan/jq) ⭐ 36,487 | 🐛 477 | 🌐 C | 📅 2026-11-02 – Command line JSON processor, to use in combination with a command-line HTTP client like cURL.
 * [resty](https://github.com/micha/resty) ⭐ 2,649 | 🐛 17 | 🌐 Shell | 📅 2023-02-17 – Little command line REST client that you can use in pipelines (bash or zsh).
 * [Insomina](https://insomnia.rest/) – A Fancy HTTP REST Client.
 
@@ -115,7 +115,7 @@
 
 * [Apitally](https://apitally.io) - Simple, privacy-focused API monitoring, analytics, and request logging.
 * [Moesif API Analytics](https://www.moesif.com/features/api-logs). Log and Understand API Traffic.
-* [morgan for expressjs](https://github.com/expressjs/morgan) ⭐ 8,202 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-01.
+* [morgan for expressjs](https://github.com/expressjs/morgan) ⭐ 8,201 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-01.
 * [PM2 by keymetrics](https://pm2.keymetrics.io).
 
 ## Modeling and SaaS
@@ -135,14 +135,14 @@
 > Used it to improve your workflow
 
 * [hashids](https://github.com/niieani/hashids.js) ⭐ 4,279 | 🐛 11 | 🌐 TypeScript | 📅 2026-02-12 – A small JavaScript library to generate YouTube-like ids from numbers.
-* [typeid-js](https://github.com/jetify-com/typeid-js) ⭐ 443 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-10 – Type-safe, K-sortable, and globally unique identifiers inspired by Stripe IDs
+* [typeid-js](https://github.com/jetify-com/typeid-js) ⭐ 444 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-10 – Type-safe, K-sortable, and globally unique identifiers inspired by Stripe IDs
 * [async-ratelimiter](https://github.com/microlinkhq/async-ratelimiter) ⭐ 335 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-29 – Rate limit made simple, easy, async, backed in Redis.
 
 ## Frameworks
 
 > Designed specifically for building RESTful API's Quickly.
 
-* [FastAPI](https://github.com/tiangolo/fastapi) ⭐ 104,986 | 🐛 48 | 🌐 Python | 📅 2026-11-24.
+* [FastAPI](https://github.com/tiangolo/fastapi) ⭐ 105,088 | 🐛 47 | 🌐 Python | 📅 2026-11-24.
 * [Loopback](http://loopback.io).
 * [rest-hapi](https://resthapi.com).
 * [Sails.js](http://sailsjs.org).
@@ -161,4 +161,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
