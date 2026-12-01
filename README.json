@@ -21,7 +21,7 @@
                 "open_issues": 183,
                 "owner": "microsoft",
                 "repo": "api-guidelines",
-                "stars": 23364,
+                "stars": 23363,
                 "topics": [
                   "api",
                   "guidelines",
@@ -120,10 +120,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-05-03T19:24:28Z",
-                "open_issues": 218,
+                "open_issues": 217,
                 "owner": "n0shake",
                 "repo": "Public-APIs",
-                "stars": 24166,
+                "stars": 24171,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:07:31.294Z"
@@ -141,10 +141,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2024-06-23T16:11:30Z",
-                "open_issues": 13,
+                "open_issues": 12,
                 "owner": "toddmotto",
                 "repo": "public-apis",
-                "stars": 2742,
+                "stars": 2741,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:07:31.294Z"
@@ -168,11 +168,11 @@
                 "id": 542284380,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T13:56:34Z",
-                "open_issues": 2020,
+                "last_commit": "2026-12-01T08:34:34Z",
+                "open_issues": 2014,
                 "owner": "usebruno",
                 "repo": "bruno",
-                "stars": 48642,
+                "stars": 48678,
                 "topics": [
                   "api-client",
                   "api-testing",
@@ -208,7 +208,7 @@
                 "open_issues": 372,
                 "owner": "httpie",
                 "repo": "cli",
-                "stars": 38773,
+                "stars": 38779,
                 "topics": [
                   "api",
                   "api-client",
@@ -246,11 +246,11 @@
                 "id": 5101141,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-02T07:08:10Z",
-                "open_issues": 477,
+                "last_commit": "2026-12-01T06:35:03Z",
+                "open_issues": 487,
                 "owner": "jqlang",
                 "repo": "jq",
-                "stars": 36487,
+                "stars": 36504,
                 "topics": [
                   "jq"
                 ]
@@ -301,7 +301,7 @@
                 "open_issues": 726,
                 "owner": "typicode",
                 "repo": "json-server",
-                "stars": 75750,
+                "stars": 75744,
                 "topics": [
                   "api",
                   "fake",
@@ -326,8 +326,8 @@
                 "id": 32814581,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-10-28T13:44:26Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T07:44:33Z",
+                "open_issues": 2,
                 "owner": "marmelab",
                 "repo": "FakeRest",
                 "stars": 454,
@@ -451,7 +451,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:15:45.380Z",
+    "last_updated": "2026-12-01T08:55:39.127Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources for design and implement RESTful API's.",
@@ -463,7 +463,7 @@
       "open_issues": 5,
       "owner": "Kikobeats",
       "repo": "awesome-api",
-      "stars": 2998,
+      "stars": 2997,
       "topics": [
         "awesome",
         "awesome-list"
