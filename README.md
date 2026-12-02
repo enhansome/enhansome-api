@@ -8,7 +8,7 @@
 
 > REST allows us to create services and applications that can be used by any device or client who understands HTTP.
 
-* [Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines) ⭐ 23,363 | 🐛 183 | 📅 2026-10-30.
+* [Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines) ⭐ 23,366 | 🐛 182 | 📅 2026-10-30.
 * [HTTP API Design by Heroku](https://github.com/interagent/http-api-design) ⭐ 13,666 | 🐛 30 | 📅 2024-01-16.
 * [How to (and how not to) design REST APIs](https://github.com/stickfigure/blog/wiki/How-to-%28and-how-not-to%29-design-REST-APIs) ⭐ 573 | 🐛 0 | 📅 2024-01-08
 * [IBM Watson REST API Guidelines](https://github.com/watson-developer-cloud/api-guidelines) ⭐ 135 | 🐛 0 | 📅 2021-07-21.
@@ -69,8 +69,8 @@
 
 ### Curated list
 
-* [Awesome APIs Directory](https://github.com/Abhishaker17/Awesome-APIs) ⭐ 24,171 | 🐛 217 | 📅 2026-05-03 – A public list of APIs from round the web.
-* [public apis](https://github.com/toddmotto/public-apis) ⭐ 2,741 | 🐛 12 | 📅 2024-06-23 – A collective list of public JSON APIs for use in web development.
+* [Awesome APIs Directory](https://github.com/Abhishaker17/Awesome-APIs) ⭐ 24,170 | 🐛 219 | 📅 2026-05-03 – A public list of APIs from round the web.
+* [public apis](https://github.com/toddmotto/public-apis) ⭐ 2,742 | 🐛 12 | 📅 2024-06-23 – A collective list of public JSON APIs for use in web development.
 
 ### Directory
 
@@ -78,16 +78,16 @@
 
 ### Querying
 
-* [Bruno](https://github.com/usebruno/bruno) ⭐ 48,678 | 🐛 2,014 | 🌐 JavaScript | 📅 2026-12-01 - Opensource IDE for exploring and testing APIs.
-* [httpie](https://github.com/jkbrzt/httpie) ⭐ 38,779 | 🐛 372 | 🌐 Python | 📅 2024-12-17 – Command line HTTP client, far more dev-friendly than `curl`.
-* [jq](https://github.com/stedolan/jq) ⭐ 36,504 | 🐛 487 | 🌐 C | 📅 2026-12-01 – Command line JSON processor, to use in combination with a command-line HTTP client like cURL.
+* [Bruno](https://github.com/usebruno/bruno) ⭐ 48,705 | 🐛 2,008 | 🌐 JavaScript | 📅 2026-12-02 - Opensource IDE for exploring and testing APIs.
+* [httpie](https://github.com/jkbrzt/httpie) ⭐ 38,799 | 🐛 374 | 🌐 Python | 📅 2024-12-17 – Command line HTTP client, far more dev-friendly than `curl`.
+* [jq](https://github.com/stedolan/jq) ⭐ 36,543 | 🐛 491 | 🌐 C | 📅 2026-12-01 – Command line JSON processor, to use in combination with a command-line HTTP client like cURL.
 * [resty](https://github.com/micha/resty) ⭐ 2,649 | 🐛 17 | 🌐 Shell | 📅 2023-02-17 – Little command line REST client that you can use in pipelines (bash or zsh).
 * [Insomina](https://insomnia.rest/) – A Fancy HTTP REST Client.
 
 ### Mocking
 
 * [json-server](https://github.com/typicode/json-server) ⭐ 75,744 | 🐛 726 | 🌐 JavaScript | 📅 2026-11-28 – Get a full fake REST API with zero coding in less than 30 seconds.
-* [FakeRest](https://github.com/marmelab/FakeRest) ⭐ 454 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 – Patch XMLHttpRequest to fake a REST API client-side.
+* [FakeRest](https://github.com/marmelab/FakeRest) ⭐ 454 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 – Patch XMLHttpRequest to fake a REST API client-side.
 * [Beeceptor](https://beeceptor.com) - Beeceptor helps intercepting API calls and mocking them selectively. Creates an endpoint for wrapping original API and routes requests.
 * [JSON Placeholder](http://jsonplaceholder.typicode.com/) – Free online REST service that you can use whenever you need some fake data.
 * [MockServer](https://www.mock-server.com) - Mocking, debugging proxy and chaos engineering for HTTP, gRPC, GraphQL, LLM, MCP, Kafka, TCP and more; mock APIs, record/replay and inspect traffic, verify requests, and inject chaos. Docker, JAR, Helm.
@@ -115,7 +115,7 @@
 
 * [Apitally](https://apitally.io) - Simple, privacy-focused API monitoring, analytics, and request logging.
 * [Moesif API Analytics](https://www.moesif.com/features/api-logs). Log and Understand API Traffic.
-* [morgan for expressjs](https://github.com/expressjs/morgan) ⭐ 8,203 | 🐛 29 | 🌐 JavaScript | 📅 2026-11-01.
+* [morgan for expressjs](https://github.com/expressjs/morgan) ⭐ 8,204 | 🐛 29 | 🌐 JavaScript | 📅 2026-11-01.
 * [PM2 by keymetrics](https://pm2.keymetrics.io).
 
 ## Modeling and SaaS
@@ -142,7 +142,7 @@
 
 > Designed specifically for building RESTful API's Quickly.
 
-* [FastAPI](https://github.com/tiangolo/fastapi) ⭐ 105,137 | 🐛 61 | 🌐 Python | 📅 2026-12-01.
+* [FastAPI](https://github.com/tiangolo/fastapi) ⭐ 105,185 | 🐛 46 | 🌐 Python | 📅 2026-12-02.
 * [Loopback](http://loopback.io).
 * [rest-hapi](https://resthapi.com).
 * [Sails.js](http://sailsjs.org).
@@ -161,4 +161,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
